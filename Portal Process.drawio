@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="2">
+<mxfile host="app.diagrams.net" pages="3">
   <diagram name="Xử lý đơn hàng cơ bản" id="LVWf20BjzhtSKJ_smsw5">
     <mxGraphModel dx="1794" dy="1145" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
@@ -36,28 +36,28 @@
         <mxCell id="debt" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="04. Kiểm tra công nợ" vertex="1">
           <mxGeometry height="70" width="170" x="690" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="over" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rhombus;fillColor=#FFFFFF;strokeColor=#4281C4;fontColor=#174775;fontStyle=1;html=1;" value="Vượt hạn mức?" vertex="1">
+        <mxCell id="over" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rhombus;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;fontStyle=1;html=1;" value="Vượt hạn mức?" vertex="1">
           <mxGeometry height="90" width="150" x="900" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="request" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;fillColor=#FDECEC;strokeColor=#D65A55;fontColor=#A52A26;html=1;" value="Gửi yêu cầu duyệt vượt hạn mức" vertex="1">
+        <mxCell id="request" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="Gửi yêu cầu duyệt vượt hạn mức" vertex="1">
           <mxGeometry height="70" width="170" x="890" y="145" as="geometry" />
         </mxCell>
         <mxCell id="wait" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="Chờ kết quả phê duyệt" vertex="1">
           <mxGeometry height="70" width="175" x="670" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="split" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="&lt;b&gt;05. Tách đơn&lt;/b&gt;&lt;br&gt;&lt;small&gt;Tách thành nhiều đơn nếu cần&lt;/small&gt;" vertex="1">
+        <mxCell id="split" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="&lt;b&gt;05. Tách đơn&lt;/b&gt;&lt;br&gt;&lt;small&gt;Tách thành nhiều đơn nếu cần&lt;/small&gt;" vertex="1">
           <mxGeometry height="70" width="180" x="1100" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="info" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="&lt;b&gt;06. Nhập thông tin đơn&lt;/b&gt;&lt;br&gt;&lt;small&gt;Ngày giao dự kiến&lt;br&gt;Kiểu chuyến xe&lt;/small&gt;" vertex="1">
+        <mxCell id="info" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="&lt;b&gt;06. Nhập thông tin đơn&lt;/b&gt;&lt;br&gt;&lt;small&gt;Ngày giao dự kiến&lt;br&gt;Kiểu chuyến xe&lt;/small&gt;" vertex="1">
           <mxGeometry height="85" width="180" x="1310" y="25" as="geometry" />
         </mxCell>
-        <mxCell id="truck" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="07. Xếp xe" vertex="1">
+        <mxCell id="truck" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="07. Xếp xe" vertex="1">
           <mxGeometry height="65" width="180" x="1310" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="send" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="08. Xác nhận gửi đơn vào NAV" vertex="1">
+        <mxCell id="send" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="08. Xác nhận gửi đơn vào NAV" vertex="1">
           <mxGeometry height="65" width="180" x="1100" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="end" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;arcSize=50;fontStyle=1;html=1;" value="Hoàn tất" vertex="1">
+        <mxCell id="end" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;arcSize=50;fontStyle=1;html=1;" value="Hoàn tất" vertex="1">
           <mxGeometry height="55" width="180" x="1100" y="260" as="geometry" />
         </mxCell>
         <mxCell id="e3" edge="1" parent="admin" source="select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="stock" value="">
@@ -116,7 +116,7 @@
         <mxCell id="review" parent="bod" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="Xem xét yêu cầu vượt hạn mức" vertex="1">
           <mxGeometry height="65" width="175" x="670" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="decision" parent="bod" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rhombus;fillColor=#FFFFFF;strokeColor=#4281C4;fontColor=#174775;fontStyle=1;html=1;" value="Phê duyệt?" vertex="1">
+        <mxCell id="decision" parent="bod" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rhombus;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;fontStyle=1;html=1;" value="Phê duyệt?" vertex="1">
           <mxGeometry height="90" width="150" x="470" y="25" as="geometry" />
         </mxCell>
         <mxCell id="reject" parent="bod" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;fillColor=#FDECEC;strokeColor=#D65A55;fontColor=#A52A26;arcSize=50;fontStyle=1;html=1;" value="Kết thúc – Từ chối" vertex="1">
@@ -132,7 +132,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="legend" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526B7B;align=left;html=1;" value="Xanh dương: kiểm tra / xử lý    •    Xanh lá: thực hiện / hoàn tất    •    Đỏ: ngoại lệ / từ chối    •    Vàng: lưu ý" vertex="1">
+        <mxCell id="legend" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526B7B;align=left;html=1;" value="Xanh lá: Sales Supervisor / BOD    •    Xanh dương: Sales Admin    •    Đỏ: cảnh báo / từ chối    •    Vàng: lưu ý" vertex="1">
           <mxGeometry height="36" width="1510" y="742" as="geometry" />
         </mxCell>
         <mxCell id="e2" edge="1" parent="1" source="po" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="select" value="">
@@ -182,6 +182,26 @@
         </mxCell>
         <mxCell id="2PshIO1URAfzPbRKRtKU-36" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526B7B;align=left;html=1;" value="Xanh dương: kiểm tra / xử lý    •    Xanh lá: thực hiện / hoàn tất    •    Đỏ: ngoại lệ / từ chối    •    Vàng: lưu ý" vertex="1">
           <mxGeometry height="36" width="1510" x="-277" y="1172" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="khung-quy-trinh-ba-bo-phan" name="Khung quy trình 3 bộ phận">
+    <mxGraphModel dx="1794" dy="1145" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="framework-title" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;fontColor=#153D50;align=left;html=1;" value="KHUNG QUY TRÌNH 3 BỘ PHẬN" vertex="1">
+          <mxGeometry height="42" width="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="framework-supervisor" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#D8EFE1;swimlaneFillColor=#F5FBF7;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="Sales Supervisor" vertex="1">
+          <mxGeometry height="220" width="1510" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="framework-admin" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#DCEBFC;swimlaneFillColor=#F5F9FF;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="Sales Admin" vertex="1">
+          <mxGeometry height="220" width="1510" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="framework-bod" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#D8EFE1;swimlaneFillColor=#F5FBF7;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="BOD" vertex="1">
+          <mxGeometry height="220" width="1510" y="510" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
