@@ -143,10 +143,76 @@
     </mxGraphModel>
   </diagram>
   <diagram id="SRYMhQymb4IZhIHXbeGo" name="Sau duyệt đơn cơ bản">
-    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2100" dy="1150" grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="after-title" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;fontColor=#153D50;align=left;html=1;" value="QUY TRÌNH SAU DUYỆT ĐƠN CƠ BẢN" vertex="1">
+          <mxGeometry x="0" y="0" width="1950" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="after-sub" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=14;fontColor=#526B7B;align=left;html=1;" value="XE NỘI BỘ / XE THUÊ NGOÀI" vertex="1">
+          <mxGeometry x="0" y="43" width="1950" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="after-admin" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#DCEBFC;swimlaneFillColor=#F5F9FF;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="Sales Admin" vertex="1">
+          <mxGeometry x="0" y="80" width="1950" height="570" as="geometry" />
+        </mxCell>
+        <mxCell id="after-logistics" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#D8EFE1;swimlaneFillColor=#F5FBF7;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="Logistics" vertex="1">
+          <mxGeometry x="0" y="650" width="1950" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="after-start" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="Đơn đã duyệt" vertex="1">
+          <mxGeometry x="145" y="70" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="after-type" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rhombus;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;fontStyle=1;html=1;" value="Kiểu chuyến xe?" vertex="1">
+          <mxGeometry x="360" y="55" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="after-select" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="&lt;b&gt;Chọn đơn hàng&lt;/b&gt;&lt;br&gt;&lt;small&gt;Tab Sales Header&lt;/small&gt;" vertex="1">
+          <mxGeometry x="600" y="65" width="220" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-print" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="In phiếu xuất kho" vertex="1">
+          <mxGeometry x="1080" y="300" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-ship" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="Post Ship" vertex="1">
+          <mxGeometry x="1330" y="300" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-depart" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="Xuất phát xe" vertex="1">
+          <mxGeometry x="1530" y="300" width="180" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-invoice" parent="after-admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E8F2FF;strokeColor=#4281C4;fontColor=#174775;html=1;" value="Post Invoice" vertex="1">
+          <mxGeometry x="1750" y="300" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-arrange" parent="after-logistics" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="&lt;b&gt;Xếp xe&lt;/b&gt;&lt;br&gt;&lt;small&gt;Cập nhật thông tin chuyến xe&lt;/small&gt;" vertex="1">
+          <mxGeometry x="590" y="70" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="after-plate" parent="after-logistics" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="Nhập biển số xe&lt;br&gt;&lt;small&gt;ngay khi có&lt;/small&gt;" vertex="1">
+          <mxGeometry x="870" y="70" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e1" edge="1" parent="after-admin" source="after-start" target="after-type" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e2" edge="1" parent="after-admin" source="after-type" target="after-select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="Xe nội bộ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e3" edge="1" parent="1" source="after-type" target="after-arrange" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="Xe thuê ngoài">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e4" edge="1" parent="after-admin" source="after-select" target="after-print" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e5" edge="1" parent="after-logistics" source="after-arrange" target="after-plate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e6" edge="1" parent="1" source="after-plate" target="after-print" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e7" edge="1" parent="after-admin" source="after-print" target="after-ship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e8" edge="1" parent="after-admin" source="after-ship" target="after-depart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="after-e9" edge="1" parent="after-admin" source="after-depart" target="after-invoice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
