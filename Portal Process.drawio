@@ -1,10 +1,10 @@
 <mxfile host="app.diagrams.net" pages="2">
-  <diagram name="Page-1" id="LVWf20BjzhtSKJ_smsw5">
-    <mxGraphModel dx="1821" dy="1162" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+  <diagram name="Xử lý đơn hàng cơ bản" id="LVWf20BjzhtSKJ_smsw5">
+    <mxGraphModel dx="1794" dy="1145" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;fontColor=#153D50;align=left;html=1;" value="QUY TRÌNH XỬ LÝ ĐƠN HÀNG PO" vertex="1">
+        <mxCell id="title" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;fontColor=#153D50;align=left;html=1;" value="QUY TRÌNH XỬ LÝ ĐƠN HÀNG CƠ BẢN" vertex="1">
           <mxGeometry height="42" width="1510" as="geometry" />
         </mxCell>
         <mxCell id="sub" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=14;fontColor=#526B7B;align=left;html=1;" value="ORDER PORTAL  /  WEB ADMIN  /  NAV" vertex="1">
@@ -59,9 +59,6 @@
         </mxCell>
         <mxCell id="end" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;arcSize=50;fontStyle=1;html=1;" value="Hoàn tất" vertex="1">
           <mxGeometry height="55" width="180" x="1100" y="260" as="geometry" />
-        </mxCell>
-        <mxCell id="note" parent="admin" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;shape=note;size=15;fillColor=#FFF5CE;strokeColor=#D8B34D;fontColor=#725417;fontSize=14;align=left;spacing=10;html=1;" value="&lt;b&gt;NOTE&lt;/b&gt;&lt;br&gt;Nhập đầy đủ thông tin cho từng đơn con trước khi xếp xe." vertex="1">
-          <mxGeometry height="95" width="180" x="1310" y="245" as="geometry" />
         </mxCell>
         <mxCell id="e3" edge="1" parent="admin" source="select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="stock" value="">
           <mxGeometry relative="1" as="geometry">
@@ -156,6 +153,9 @@
               <mxPoint x="260" y="280" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="note" parent="1" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;shape=note;size=15;fillColor=#FFF5CE;strokeColor=#D8B34D;fontColor=#725417;fontSize=14;align=left;spacing=10;html=1;" value="&lt;b&gt;NOTE&lt;/b&gt;&lt;br&gt;Nhập đầy đủ thông tin cho từng đơn con trước khi xếp xe." vertex="1">
+          <mxGeometry height="95" width="180" x="1522" y="510" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
