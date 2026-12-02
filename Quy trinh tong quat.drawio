@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="LVWf20BjzhtSKJ_smsw5">
-    <mxGraphModel dx="2121" dy="1272" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="3154" dy="1892" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -156,6 +156,9 @@
               <mxPoint x="260" y="280" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="LuY3Q-RabmIIKQwWLGnH-2" parent="1" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;arcSize=50;fontStyle=1;html=1;" value="Hoàn tất" vertex="1">
+          <mxGeometry height="55" width="180" x="575" y="979" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
