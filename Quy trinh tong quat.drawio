@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="LVWf20BjzhtSKJ_smsw5">
-    <mxGraphModel dx="3154" dy="1892" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="QT01-Tổng quan" id="LVWf20BjzhtSKJ_smsw5">
+    <mxGraphModel dx="2563" dy="1538" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -159,6 +159,29 @@
         </mxCell>
         <mxCell id="LuY3Q-RabmIIKQwWLGnH-2" parent="1" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;arcSize=50;fontStyle=1;html=1;" value="Hoàn tất" vertex="1">
           <mxGeometry height="55" width="180" x="575" y="979" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="5QSAeM9w60gHr-AlHLRl" name="QT02">
+    <mxGraphModel dx="2563" dy="1538" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eXLjK4V0WTc8Q5NnT1Af-1" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=25;fontStyle=1;fontColor=#153D50;align=left;html=1;" value="QUY TRÌNH&amp;nbsp;" vertex="1">
+          <mxGeometry height="42" width="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="eXLjK4V0WTc8Q5NnT1Af-3" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#D8EFE1;swimlaneFillColor=#F5FBF7;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="Sales Supervisor" vertex="1">
+          <mxGeometry height="135" width="1510" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="eXLjK4V0WTc8Q5NnT1Af-7" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#DCEBFC;swimlaneFillColor=#F5F9FF;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="Sales Admin" vertex="1">
+          <mxGeometry height="365" width="1510" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="eXLjK4V0WTc8Q5NnT1Af-30" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#D8EFE1;swimlaneFillColor=#F5FBF7;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="BOD" vertex="1">
+          <mxGeometry height="150" width="1510" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="eXLjK4V0WTc8Q5NnT1Af-36" parent="1" style="text;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526B7B;align=left;html=1;" value="Xanh dương: kiểm tra / xử lý    •    Xanh lá: thực hiện / hoàn tất    •    Đỏ: ngoại lệ / từ chối    •    Vàng: lưu ý" vertex="1">
+          <mxGeometry height="36" width="1510" y="742" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
