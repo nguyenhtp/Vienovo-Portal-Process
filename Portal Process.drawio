@@ -139,6 +139,12 @@
         <mxCell id="note" parent="1" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;shape=note;size=15;fillColor=#FFF5CE;strokeColor=#D8B34D;fontColor=#725417;fontSize=14;align=left;spacing=10;html=1;gradientColor=#D4E1F5;opacity=30;verticalAlign=top;" value="&lt;b&gt;NOTE&lt;/b&gt;&lt;br&gt;Nhập đầy đủ thông tin cho từng đơn con trước khi xếp xe." vertex="1">
           <mxGeometry height="561" width="328" x="1553" y="89" as="geometry" />
         </mxCell>
+        <mxCell id="rule-split-deliveries" parent="admin" style="shape=note;size=15;whiteSpace=wrap;html=1;fillColor=#FFF5CE;strokeColor=#D8B34D;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#725417;align=left;verticalAlign=top;spacing=10;" value="&lt;b&gt;PO giao nhiều lần&lt;/b&gt;&lt;br&gt;Tách thành số đơn con bằng số lần giao, kể cả khi dùng cùng một xe.&lt;br&gt;&lt;br&gt;&lt;b&gt;Mỗi chuyến xe có đúng 1 phiếu xuất kho và 1 hóa đơn.&lt;/b&gt;" vertex="1">
+          <mxGeometry x="1090" y="150" width="200" height="205" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-split-deliveries-link" parent="admin" source="split" target="rule-split-deliveries" style="noEdgeStyle=1;dashed=1;dashPattern=4 4;endArrow=none;strokeColor=#A47C28;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -211,6 +217,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="after-e9" edge="1" parent="after-admin" source="after-depart" target="after-invoice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-stock-lot-no" parent="after-admin" style="shape=note;size=15;whiteSpace=wrap;html=1;fillColor=#FFF5CE;strokeColor=#D8B34D;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#725417;align=left;verticalAlign=top;spacing=10;" value="&lt;b&gt;Thiếu hàng trước khi in phiếu xuất kho&lt;/b&gt;&lt;br&gt;Nếu kho xuất chưa kịp lên hàng, nhập phần số lượng còn thiếu từ kho Intransit vào kho xuất (ví dụ FG-HCM) trước khi in phiếu.&lt;br&gt;&lt;br&gt;&lt;b&gt;&lt;span style=&quot;color:#A52A26&quot;&gt;Bắt buộc có Lot No. trên phiếu xuất kho.&lt;/span&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry x="1240" y="90" width="500" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-stock-lot-no-link" parent="after-admin" source="after-print" target="rule-stock-lot-no" style="noEdgeStyle=1;dashed=1;dashPattern=4 4;endArrow=none;strokeColor=#A47C28;html=1;exitX=0.85;exitY=0;entryX=0.037;entryY=1;entryPerimeter=0;" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
