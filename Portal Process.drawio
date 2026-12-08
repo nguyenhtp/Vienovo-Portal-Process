@@ -101,7 +101,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="bod" parent="1" style="swimlane;horizontal=0;startSize=125;fillColor=#D8EFE1;swimlaneFillColor=#F5FBF7;strokeColor=#B7CAD4;fontSize=17;fontStyle=1;fontColor=#23465A;rounded=0;html=1;" value="BOD" vertex="1">
-          <mxGeometry height="150" width="1510" y="500" as="geometry" />
+          <mxGeometry height="257" width="1510" y="500" as="geometry" />
         </mxCell>
         <mxCell id="review" parent="bod" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;arcSize=14;fillColor=#E5F5EB;strokeColor=#329365;fontColor=#145C39;html=1;" value="Xem xét yêu cầu vượt hạn mức" vertex="1">
           <mxGeometry height="65" width="175" x="887" y="40.5" as="geometry" />
@@ -110,7 +110,7 @@
           <mxGeometry height="90" width="150" x="470" y="25" as="geometry" />
         </mxCell>
         <mxCell id="reject" parent="bod" style="whiteSpace=wrap;fontFamily=Arial;fontSize=16;strokeWidth=1.5;rounded=1;fillColor=#FDECEC;strokeColor=#D65A55;fontColor=#A52A26;arcSize=50;fontStyle=1;html=1;" value="Kết thúc" vertex="1">
-          <mxGeometry height="55" width="165" x="226" y="42" as="geometry" />
+          <mxGeometry height="55" width="165" x="462.5" y="180" as="geometry" />
         </mxCell>
         <mxCell id="e10" edge="1" parent="bod" source="review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#537C92;fontColor=#537C92;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=0;exitY=0.5;entryX=1;entryY=0.5277777777777778;" target="decision" value="">
           <mxGeometry relative="1" as="geometry">
@@ -120,7 +120,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" edge="1" parent="bod" source="decision" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#C43E39;fontColor=#C43E39;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=0;exitY=0.49444444444444446;entryX=1;entryY=0.5;" target="reject" value="Từ chối">
+        <mxCell id="e11" edge="1" parent="bod" source="decision" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#C43E39;fontColor=#C43E39;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="reject" value="Từ chối">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
@@ -149,7 +149,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="SRYMhQymb4IZhIHXbeGo" name="Sau duyệt đơn cơ bản">
-    <mxGraphModel dx="2929" dy="1757" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
