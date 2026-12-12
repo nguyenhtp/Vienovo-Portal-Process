@@ -249,10 +249,13 @@
     </mxGraphModel>
   </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel dx="2255" dy="1845" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="1555" dy="1272" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="CPY-RbiqgX1grnryuRhM-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="304" width="1190" x="57" y="1888" as="geometry" />
+        </mxCell>
         <mxCell id="sup" parent="1" style="swimlane;horizontal=1;startSize=46;fillColor=#CDEEDF;swimlaneFillColor=#F3FBF7;strokeColor=#35946F;fontColor=#205742;fontSize=20;fontStyle=1;html=1;collapsible=0;" value="Sales Supervisor" vertex="1">
           <mxGeometry height="1738" width="233" x="57" y="148" as="geometry" />
         </mxCell>
@@ -353,7 +356,7 @@
           <mxGeometry height="59" width="558" x="345" y="1595" as="geometry" />
         </mxCell>
         <mxCell id="shared-caption" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#34556B;" value="HOÀN TẤT CHUYẾN" vertex="1">
-          <mxGeometry height="33" width="266" x="57" y="1905" as="geometry" />
+          <mxGeometry height="31" width="197" x="75" y="1903" as="geometry" />
         </mxCell>
         <mxCell id="rating-choice" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rhombus;fontStyle=1;fillColor=#FFFFFF;strokeColor=#65829A;fontColor=#1C405B;" value="Có đánh giá?" vertex="1">
           <mxGeometry height="66" width="164" x="357" y="1903" as="geometry" />
