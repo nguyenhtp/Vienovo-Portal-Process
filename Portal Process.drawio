@@ -249,7 +249,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel dx="1555" dy="1272" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="1919" dy="1570" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -339,6 +339,9 @@
         </mxCell>
         <mxCell id="reject" parent="finance" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#FFE6E1;strokeColor=#B7554A;fontColor=#802E26;arcSize=50;" value="Kết thúc" vertex="1">
           <mxGeometry height="52" width="176" x="25" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="7x4cFnYZneK0mN1wGhWO-1" parent="finance" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=standard;symbol=timer;labelPerimeter=1;fillColor=#FFE2E1;strokeColor=#FF0000;" value="" vertex="1">
+          <mxGeometry height="33" width="33" x="181" y="146" as="geometry" />
         </mxCell>
         <mxCell id="logistics" parent="1" style="swimlane;horizontal=1;startSize=46;fillColor=#D8EEF4;swimlaneFillColor=#F2FAFC;strokeColor=#408CA2;fontColor=#1C586E;fontSize=20;fontStyle=1;html=1;collapsible=0;" value="Logistics" vertex="1">
           <mxGeometry height="1738" width="305" x="942" y="148" as="geometry" />
@@ -431,7 +434,7 @@
         <mxCell id="wait-to-review" edge="1" parent="1" source="wait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="review" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="approve-to-pick" edge="1" parent="1" source="approve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="pick" value="Được duyệt · xử lý lại PO">
+        <mxCell id="approve-to-pick" edge="1" parent="1" source="approve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#FF0000;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fillColor=#f8cecc;" target="pick" value="&lt;span style=&quot;background-color: light-dark(rgb(255, 226, 225), rgb(212, 225, 245));&quot;&gt;Được duyệt · xử lý lại PO&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 226, 225), rgb(212, 225, 245));&quot;&gt;trong vòng 24 tiếng&lt;/span&gt;&lt;/div&gt;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="921" y="827" />
