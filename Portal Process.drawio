@@ -249,7 +249,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel dx="3110" dy="2545" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="3221" dy="2636" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -313,7 +313,7 @@
         <mxCell id="invoice-print" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#E4F1FF;strokeColor=#477DA8;fontColor=#1A4B73;" value="In hóa đơn" vertex="1">
           <mxGeometry height="52" width="188" x="55" y="1634" as="geometry" />
         </mxCell>
-        <mxCell id="split-rule" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;fillColor=#FFF2CD;strokeColor=#d6b656;shape=note;size=12;align=left;verticalAlign=top;fontSize=14;" value="&lt;b&gt;PO giao nhiều lần&lt;/b&gt;&lt;br&gt;Số đơn con bằng số lần giao, kể cả cùng xe. Mỗi chuyến có 1 phiếu xuất kho và 1 hóa đơn." vertex="1">
+        <mxCell id="split-rule" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;fillColor=#FFF2CD;strokeColor=#FFD966;shape=note;size=12;align=left;verticalAlign=top;fontSize=14;" value="&lt;b&gt;PO giao nhiều lần&lt;/b&gt;&lt;br&gt;Số đơn con bằng số lần giao, kể cả cùng xe. Mỗi chuyến có 1 phiếu xuất kho và 1 hóa đơn." vertex="1">
           <mxGeometry height="151" width="132" x="-102" y="593" as="geometry" />
         </mxCell>
         <mxCell id="split-to-split-rule" edge="1" parent="admin" source="split" style="rounded=0;html=1;endArrow=none;endFill=0;strokeWidth=1.7;strokeColor=#A67D2B;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=6;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=1 1;" target="split-rule" value="">
