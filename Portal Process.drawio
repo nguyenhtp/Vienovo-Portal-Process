@@ -249,7 +249,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel dx="1919" dy="1570" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="4510" dy="3690" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -355,7 +355,7 @@
         <mxCell id="plate" parent="logistics" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#E0F3F8;strokeColor=#408CA2;fontColor=#1C586E;" value="Nhập biển số xe và tài xế&lt;br&gt;&lt;small&gt;Ngay khi có thông tin&lt;/small&gt;" vertex="1">
           <mxGeometry height="59" width="225" x="41" y="1175" as="geometry" />
         </mxCell>
-        <mxCell id="depart" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#FF6666;strokeColor=#FF3333;fontColor=#ffffff;strokeWidth=2;" value="&lt;b&gt;Xuất phát xe&lt;/b&gt;&lt;br&gt;&lt;small&gt;Chưa chốt người xác nhận hoặc điều kiện tự động&lt;/small&gt;" vertex="1">
+        <mxCell id="depart" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=light-dark(#FFCCCC,#D4E1F5);strokeColor=#FF3333;fontColor=#476579;strokeWidth=2;" value="&lt;b&gt;Xuất phát xe&lt;/b&gt;&lt;br&gt;&lt;small&gt;Chưa chốt người xác nhận hoặc điều kiện tự động&lt;/small&gt;" vertex="1">
           <mxGeometry height="59" width="558" x="345" y="1595" as="geometry" />
         </mxCell>
         <mxCell id="shared-caption" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#34556B;" value="HOÀN TẤT CHUYẾN" vertex="1">
