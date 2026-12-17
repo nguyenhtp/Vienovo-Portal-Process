@@ -1,60 +1,4 @@
 <mxfile host="app.diagrams.net" pages="7">
-  <diagram id="order-meeting-agenda-v1" name="Nội dung buổi họp">
-    <mxGraphModel dx="1280" dy="720" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" math="0" shadow="0" adaptiveColors="auto">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="agenda-background" parent="1" value="" style="rounded=0;html=1;fillColor=#F6F9F8;strokeColor=none;locked=1;movable=0;resizable=0;selectable=0;connectable=0;" vertex="1">
-          <mxGeometry x="0" y="0" width="1280" height="720" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-accent" parent="1" value="" style="rounded=0;html=1;fillColor=#197457;strokeColor=none;" vertex="1">
-          <mxGeometry x="64" y="42" width="190" height="5" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-title" parent="1" value="Nội dung buổi họp" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontColor=#163447;fontSize=48;" vertex="1">
-          <mxGeometry x="64" y="72" width="1152" height="54" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-rule-01" parent="1" value="" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" vertex="1">
-          <mxGeometry x="64" y="167" width="1152" height="1" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-number-01" parent="1" value="01" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#197457;" vertex="1">
-          <mxGeometry x="68" y="168" width="50" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-item-01" parent="1" value="Quy trình Đơn hàng và thống nhất&lt;br&gt;các vấn đề" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" vertex="1">
-          <mxGeometry x="138" y="168" width="1078" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-rule-02" parent="1" value="" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" vertex="1">
-          <mxGeometry x="64" y="251" width="1152" height="1" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-number-02" parent="1" value="02" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#17628C;" vertex="1">
-          <mxGeometry x="68" y="252" width="50" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-item-02" parent="1" value="Quy trình Chuyển kho và vận chuyển" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" vertex="1">
-          <mxGeometry x="138" y="252" width="1078" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-rule-03" parent="1" value="" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" vertex="1">
-          <mxGeometry x="64" y="335" width="1152" height="1" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-number-03" parent="1" value="03" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#A84716;" vertex="1">
-          <mxGeometry x="68" y="336" width="50" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-item-03" parent="1" value="Đề xuất, góp ý từ các bộ phận" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" vertex="1">
-          <mxGeometry x="138" y="336" width="1078" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-rule-04" parent="1" value="" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" vertex="1">
-          <mxGeometry x="64" y="419" width="1152" height="1" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-number-04" parent="1" value="04" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#197457;" vertex="1">
-          <mxGeometry x="68" y="420" width="50" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-item-04" parent="1" value="Giới thiệu Zalo Mini App cho POS" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" vertex="1">
-          <mxGeometry x="138" y="420" width="1078" height="83" as="geometry" />
-        </mxCell>
-        <mxCell id="agenda-rule-end" parent="1" value="" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" vertex="1">
-          <mxGeometry x="64" y="503" width="1152" height="1" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
   <diagram name="Duyệt đơn cơ bản" id="LVWf20BjzhtSKJ_smsw5">
     <mxGraphModel dx="2617" dy="1570" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
@@ -357,8 +301,64 @@
       </root>
     </mxGraphModel>
   </diagram>
+  <diagram id="order-meeting-agenda-v1" name="Nội dung buổi họp">
+    <mxGraphModel dx="1631" dy="814" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="agenda-background" parent="1" style="rounded=0;html=1;fillColor=#F6F9F8;strokeColor=none;locked=1;movable=0;resizable=0;selectable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="720" width="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-accent" parent="1" style="rounded=0;html=1;fillColor=#197457;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="5" width="190" x="64" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-title" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontColor=#163447;fontSize=48;" value="Nội dung buổi họp" vertex="1">
+          <mxGeometry height="54" width="1152" x="64" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-rule-01" parent="1" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1152" x="64" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-number-01" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#197457;" value="01" vertex="1">
+          <mxGeometry height="83" width="50" x="68" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-item-01" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" value="Quy trình Đơn hàng và thống nhất&lt;br&gt;các vấn đề" vertex="1">
+          <mxGeometry height="83" width="1078" x="138" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-rule-02" parent="1" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1152" x="64" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-number-02" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#17628C;" value="02" vertex="1">
+          <mxGeometry height="83" width="50" x="68" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-item-02" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" value="Quy trình Chuyển kho và vận chuyển" vertex="1">
+          <mxGeometry height="83" width="1078" x="138" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-rule-03" parent="1" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1152" x="64" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-number-03" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#A84716;" value="03" vertex="1">
+          <mxGeometry height="83" width="50" x="68" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-item-03" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" value="Đề xuất, góp ý từ các bộ phận" vertex="1">
+          <mxGeometry height="83" width="1078" x="138" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-rule-04" parent="1" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1152" x="64" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-number-04" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=23;fontColor=#197457;" value="04" vertex="1">
+          <mxGeometry height="83" width="50" x="68" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-item-04" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=1;fontSize=26;fontColor=#163447;" value="Giới thiệu Zalo Mini App cho POS" vertex="1">
+          <mxGeometry height="83" width="1078" x="138" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="agenda-rule-end" parent="1" style="rounded=0;html=1;fillColor=#D1E0E7;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1" width="1152" x="64" y="503" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="2506" dy="1051" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -434,7 +434,7 @@
         <mxCell id="lot-rule" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;fillColor=#FFF3C7;strokeColor=#B79437;fontColor=#5B4616;shape=note;size=12;align=left;verticalAlign=top;fontSize=14;" value="&lt;b&gt;Thiếu hàng trước khi in&lt;/b&gt;&lt;br&gt;Nhập phần thiếu từ Intransit vào kho xuất (ví dụ FG-HCM).&lt;br&gt;&lt;b&gt;Phiếu xuất kho bắt buộc có Lot No.&lt;/b&gt;" vertex="1">
           <mxGeometry height="158" width="138" x="-98" y="1145" as="geometry" />
         </mxCell>
-        <mxCell id="title" parent="1" style="text;html=1;align=left;fontSize=30;fontStyle=1;fontColor=#153749;" value="QUY TRÌNH TẠO ĐƠN - XỬ LÝ ĐƠN - VẬN CHUYỂN" vertex="1">
+        <mxCell id="title" parent="1" style="text;html=1;align=left;fontSize=30;fontStyle=1;fontColor=#153749;" value="1. QUY TRÌNH TẠO ĐƠN - XỬ LÝ ĐƠN - VẬN CHUYỂN" vertex="1">
           <mxGeometry height="40" width="1190" x="57" y="67" as="geometry" />
         </mxCell>
         <mxCell id="finance" parent="1" style="swimlane;horizontal=1;startSize=46;fillColor=#DCF0E8;swimlaneFillColor=#F5FBF9;strokeColor=#4C927D;fontColor=#255A4D;fontSize=20;fontStyle=1;html=1;collapsible=0;" value="Finance" vertex="1">
@@ -658,11 +658,11 @@
     </mxGraphModel>
   </diagram>
   <diagram id="transfer-today-v1" name="Transfer">
-    <mxGraphModel dx="1554" dy="1203" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="2029" dy="1012" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;fontSize=32;fontStyle=1;fontColor=#153749;" value="Chuyển kho và điều xe" vertex="1">
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;fontSize=32;fontStyle=1;fontColor=#153749;" value="2. Chuyển kho và Vận chuyển" vertex="1">
           <mxGeometry height="46" width="990" x="28" y="19" as="geometry" />
         </mxCell>
         <mxCell id="current-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;fontSize=23;fontStyle=1;fontColor=#153749;" value="Luồng hiện tại · Chốt hàng và đặt xe trước khi tạo TO" vertex="1">
