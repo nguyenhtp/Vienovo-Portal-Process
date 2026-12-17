@@ -248,8 +248,61 @@
       </root>
     </mxGraphModel>
   </diagram>
+  <diagram id="order-roles-systems-v1" name="Vai trò và hệ thống">
+    <mxGraphModel dx="1326" dy="1085" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;fontSize=30;fontStyle=1;fontColor=#153749;" value="Vai trò và hệ thống tham gia" vertex="1">
+          <mxGeometry height="40" width="1100" x="25" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="role-0" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Sales Supervisor" vertex="1">
+          <mxGeometry height="54" width="315" x="25" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-0" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#d5e8d4;strokeColor=#82b366;" value="Tạo đơn nháp (Draft), gửi đơn (New)" vertex="1">
+          <mxGeometry height="54" width="770" x="352" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="role-1" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Sales Admin" vertex="1">
+          <mxGeometry height="54" width="315" x="25" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-1" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Duyệt đơn, tách đơn, gửi NAV và xử lý chứng từ giao hàng" vertex="1">
+          <mxGeometry height="54" width="770" x="352" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="role-2" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Finance Admin" vertex="1">
+          <mxGeometry height="54" width="315" x="25" y="283" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-2" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#fff2cc;strokeColor=#d6b656;" value="Xem xét và duyệt yêu cầu vượt hạn mức" vertex="1">
+          <mxGeometry height="54" width="770" x="352" y="283" as="geometry" />
+        </mxCell>
+        <mxCell id="role-3" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Logistics" vertex="1">
+          <mxGeometry height="54" width="315" x="25" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-3" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Xếp, tạo chuyến thuê ngoài và cập nhật thông tin vận chuyển" vertex="1">
+          <mxGeometry height="54" width="770" x="352" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="role-4" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="NAV ERP" vertex="1">
+          <mxGeometry height="54" width="315" x="25" y="417" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-4" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Quản lý master data, posting tài chính" vertex="1">
+          <mxGeometry height="54" width="770" x="352" y="417" as="geometry" />
+        </mxCell>
+        <mxCell id="role-5" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Order Portal / Web Admin" vertex="1">
+          <mxGeometry height="54" width="315" x="25" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-5" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Điểm trung tâm xử lý nghiệp vụ |&amp;nbsp;Validate credit, sync NAV, tạo YCVC, quản lý trip" vertex="1">
+          <mxGeometry height="54" width="770" x="352" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="label-roles" parent="1" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#476579;verticalAlign=middle;" value="Vai trò / Hệ thống" vertex="1">
+          <mxGeometry height="30" width="308" x="27" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="label-scope" parent="1" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#476579;verticalAlign=middle;" value="Chức năng chính" vertex="1">
+          <mxGeometry height="30" width="768" x="354" y="107" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="3383" dy="2236" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -313,7 +366,7 @@
         <mxCell id="invoice-print" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#E4F1FF;strokeColor=#477DA8;fontColor=#1A4B73;" value="In hóa đơn" vertex="1">
           <mxGeometry height="52" width="188" x="55" y="1634" as="geometry" />
         </mxCell>
-        <mxCell id="split-rule" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;fillColor=#FFF2CD;strokeColor=#FFD966;shape=note;size=12;align=left;verticalAlign=top;fontSize=14;" value="&lt;b&gt;PO giao nhiều lần&lt;/b&gt;&lt;br&gt;Số đơn con bằng số lần giao, kể cả cùng xe. Mỗi chuyến có 1 phiếu xuất kho và 1 hóa đơn." vertex="1">
+        <mxCell id="split-rule" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;fillColor=#FFF2CD;strokeColor=#FFD966;shape=note;size=12;align=left;verticalAlign=top;fontSize=14;" value="Số đơn con bằng số lần giao, kể cả cùng xe. Mỗi chuyến có 1 phiếu xuất kho và 1 hóa đơn." vertex="1">
           <mxGeometry height="151" width="132" x="-102" y="593" as="geometry" />
         </mxCell>
         <mxCell id="split-to-split-rule" edge="1" parent="admin" source="split" style="rounded=0;html=1;endArrow=none;endFill=0;strokeWidth=1.7;strokeColor=#A67D2B;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=6;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=1 1;" target="split-rule" value="">
@@ -356,7 +409,7 @@
           <mxGeometry height="59" width="225" x="41" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="depart" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=light-dark(#FFCCCC,#D4E1F5);strokeColor=#FF3333;fontColor=#476579;strokeWidth=2;" value="&lt;b&gt;Xuất phát xe&lt;/b&gt;" vertex="1">
-          <mxGeometry height="59" width="558" x="345" y="1595" as="geometry" />
+          <mxGeometry height="37" width="749.5" x="345" y="1595" as="geometry" />
         </mxCell>
         <mxCell id="shared-caption" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#34556B;" value="HOÀN TẤT CHUYẾN" vertex="1">
           <mxGeometry height="31" width="197" x="75" y="1903" as="geometry" />
@@ -466,13 +519,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="depart-to-invoice" edge="1" parent="1" source="depart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="invoice" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="624" y="1675" />
-              <mxPoint x="439" y="1675" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="depart-to-invoice" edge="1" parent="1" source="depart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;libavoidRouting=1;" target="invoice" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rating-choice-to-rating" edge="1" parent="1" source="rating-choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="rating" value="Có">
           <mxGeometry relative="1" as="geometry" />
@@ -505,7 +553,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="transfer-today-v1" name="Transfer">
-    <mxGraphModel dx="2004" dy="1640" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -731,59 +779,6 @@
         </mxCell>
         <mxCell id="0h_BFdTJrJXr6HJulAXH-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=13;fontFamily=Arial;fontSize=16;fillColor=#FFF4D2;strokeColor=#BC993E;fontColor=#5B4616;" value="TO là căn cứ để tạo yêu cầu vận chuyển" vertex="1">
           <mxGeometry height="232" width="342" x="1067" y="1133" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="order-roles-systems-v1" name="Vai trò và hệ thống">
-    <mxGraphModel dx="1307" dy="1070" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;html=1;align=left;fontSize=30;fontStyle=1;fontColor=#153749;" value="Vai trò và hệ thống tham gia" vertex="1">
-          <mxGeometry height="40" width="1100" x="25" y="46" as="geometry" />
-        </mxCell>
-        <mxCell id="role-0" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Sales Supervisor" vertex="1">
-          <mxGeometry height="54" width="315" x="25" y="149" as="geometry" />
-        </mxCell>
-        <mxCell id="scope-0" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#d5e8d4;strokeColor=#82b366;" value="Tạo đơn nháp (Draft), gửi đơn (New)" vertex="1">
-          <mxGeometry height="54" width="770" x="352" y="149" as="geometry" />
-        </mxCell>
-        <mxCell id="role-1" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Sales Admin" vertex="1">
-          <mxGeometry height="54" width="315" x="25" y="216" as="geometry" />
-        </mxCell>
-        <mxCell id="scope-1" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Duyệt đơn, tách đơn, gửi NAV và xử lý chứng từ giao hàng" vertex="1">
-          <mxGeometry height="54" width="770" x="352" y="216" as="geometry" />
-        </mxCell>
-        <mxCell id="role-2" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Finance Admin" vertex="1">
-          <mxGeometry height="54" width="315" x="25" y="283" as="geometry" />
-        </mxCell>
-        <mxCell id="scope-2" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#fff2cc;strokeColor=#d6b656;" value="Xem xét và duyệt yêu cầu vượt hạn mức" vertex="1">
-          <mxGeometry height="54" width="770" x="352" y="283" as="geometry" />
-        </mxCell>
-        <mxCell id="role-3" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Logistics" vertex="1">
-          <mxGeometry height="54" width="315" x="25" y="350" as="geometry" />
-        </mxCell>
-        <mxCell id="scope-3" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Xếp, tạo chuyến thuê ngoài và cập nhật thông tin vận chuyển" vertex="1">
-          <mxGeometry height="54" width="770" x="352" y="350" as="geometry" />
-        </mxCell>
-        <mxCell id="role-4" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="NAV ERP" vertex="1">
-          <mxGeometry height="54" width="315" x="25" y="417" as="geometry" />
-        </mxCell>
-        <mxCell id="scope-4" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Quản lý master data, posting tài chính" vertex="1">
-          <mxGeometry height="54" width="770" x="352" y="417" as="geometry" />
-        </mxCell>
-        <mxCell id="role-5" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=19;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Order Portal / Web Admin" vertex="1">
-          <mxGeometry height="54" width="315" x="25" y="484" as="geometry" />
-        </mxCell>
-        <mxCell id="scope-5" parent="1" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;align=left;spacingLeft=15;fontSize=18;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Điểm trung tâm xử lý nghiệp vụ |&amp;nbsp;Validate credit, sync NAV, tạo YCVC, quản lý trip" vertex="1">
-          <mxGeometry height="54" width="770" x="352" y="484" as="geometry" />
-        </mxCell>
-        <mxCell id="label-roles" parent="1" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#476579;verticalAlign=middle;" value="Vai trò / Hệ thống" vertex="1">
-          <mxGeometry height="30" width="308" x="27" y="107" as="geometry" />
-        </mxCell>
-        <mxCell id="label-scope" parent="1" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#476579;verticalAlign=middle;" value="Chức năng chính" vertex="1">
-          <mxGeometry height="30" width="768" x="354" y="107" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
