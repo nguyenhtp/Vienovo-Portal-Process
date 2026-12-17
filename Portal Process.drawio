@@ -302,12 +302,12 @@
     </mxGraphModel>
   </diagram>
   <diagram id="order-e2e-v1" name="Tổng hợp quy trình đơn hàng">
-    <mxGraphModel dx="3378" dy="2306" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="CPY-RbiqgX1grnryuRhM-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#333333;" value="" vertex="1">
-          <mxGeometry height="304" width="1190" x="57" y="1888" as="geometry" />
+          <mxGeometry height="244" width="1190" x="57" y="1924" as="geometry" />
         </mxCell>
         <mxCell id="sup" parent="1" style="swimlane;horizontal=1;startSize=46;fillColor=#CDEEDF;swimlaneFillColor=#F3FBF7;strokeColor=#35946F;fontColor=#205742;fontSize=20;fontStyle=1;html=1;collapsible=0;" value="Sales Supervisor" vertex="1">
           <mxGeometry height="1738" width="233" x="57" y="148" as="geometry" />
@@ -352,7 +352,7 @@
           <mxGeometry height="74" width="170" x="64" y="906" as="geometry" />
         </mxCell>
         <mxCell id="header" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#E4F1FF;strokeColor=#477DA8;fontColor=#1A4B73;" value="Chọn đơn tại&lt;br&gt;Sales Header" vertex="1">
-          <mxGeometry height="54" width="188" x="55" y="1042" as="geometry" />
+          <mxGeometry height="54" width="188" x="55" y="1055" as="geometry" />
         </mxCell>
         <mxCell id="print" parent="admin" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#E4F1FF;strokeColor=#477DA8;fontColor=#1A4B73;" value="In phiếu xuất kho" vertex="1">
           <mxGeometry height="52" width="188" x="55" y="1273" as="geometry" />
@@ -412,27 +412,21 @@
           <mxGeometry height="37" width="749.5" x="345" y="1595" as="geometry" />
         </mxCell>
         <mxCell id="shared-caption" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#34556B;" value="HOÀN TẤT CHUYẾN" vertex="1">
-          <mxGeometry height="31" width="197" x="75" y="1903" as="geometry" />
-        </mxCell>
-        <mxCell id="rating-choice" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rhombus;fontStyle=1;fillColor=#FFFFFF;strokeColor=#65829A;fontColor=#1C405B;" value="Có đánh giá?" vertex="1">
-          <mxGeometry height="66" width="164" x="357" y="1903" as="geometry" />
+          <mxGeometry height="31" width="197" x="75" y="1932" as="geometry" />
         </mxCell>
         <mxCell id="_oZwiMJ-7ikTr1OwSQNH-2" edge="1" parent="1" source="rating" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;libavoidRouting=1;dashed=1;dashPattern=1 1;strokeColor=#FFCA42;endArrow=none;endFill=0;strokeWidth=2;" target="_oZwiMJ-7ikTr1OwSQNH-1">
           <mxGeometry relative="1" x="-0.0035" as="geometry">
             <Array as="points">
-              <mxPoint x="1184" y="1936" />
-              <mxPoint x="1184" y="1945" />
+              <mxPoint x="952" y="1994" />
+              <mxPoint x="952" y="1994" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="rating" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#FFFFFF;strokeColor=#65829A;fontColor=#1C405B;" value="&lt;b&gt;Xếp hạng và đánh giá chuyến xe&lt;/b&gt;&lt;br&gt;&lt;small&gt;Không bắt buộc&lt;/small&gt;" vertex="1">
-          <mxGeometry height="61" width="470" x="605" y="1905.5" as="geometry" />
+        <mxCell id="rating" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#FFFFFF;strokeColor=#65829A;fontColor=#1C405B;" value="&lt;b&gt;Xếp hạng và đánh giá chuyến xe/&lt;/b&gt;&lt;div&gt;&lt;b&gt;Đánh giá đơn hàng&lt;br&gt;&lt;/b&gt;&lt;small&gt;Không bắt buộc&lt;/small&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="61" width="344" x="267" y="1963" as="geometry" />
         </mxCell>
         <mxCell id="complete" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;fillColor=#FFFFFF;strokeColor=#65829A;fontColor=#1C405B;" value="Hoàn thành chuyến" vertex="1">
-          <mxGeometry height="52" width="208" x="335" y="2018" as="geometry" />
-        </mxCell>
-        <mxCell id="end" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=17;strokeWidth=1.6;spacing=7;rounded=1;arcSize=13;arcSize=50;fontStyle=1;fillColor=#008a00;strokeColor=none;fontColor=#ffffff;" value="Kết thúc đơn hàng" vertex="1">
-          <mxGeometry height="52" width="208" x="335" y="2105" as="geometry" />
+          <mxGeometry height="52" width="208" x="335" y="2077" as="geometry" />
         </mxCell>
         <mxCell id="draft-to-submit" edge="1" parent="1" source="draft" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="submit" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -471,12 +465,6 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="invoice-to-invoice-print" edge="1" parent="1" source="invoice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="invoice-print" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="invoice-print-to-rating-choice" edge="1" parent="1" source="invoice-print" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rating-choice" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="complete-to-end" edge="1" parent="1" source="complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="end" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="submit-to-pick" edge="1" parent="1" source="submit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="pick" value="">
@@ -530,17 +518,9 @@
         <mxCell id="depart-to-invoice" edge="1" parent="1" source="depart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;libavoidRouting=1;" target="invoice" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rating-choice-to-rating" edge="1" parent="1" source="rating-choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="rating" value="Có">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="rating-choice-to-complete" edge="1" parent="1" source="rating-choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="complete" value="Bỏ qua">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="rating-to-complete" edge="1" parent="1" source="rating" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="complete" value="">
+        <mxCell id="rating-choice-to-complete" edge="1" parent="1" source="rating" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;fontColor=#284D65;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;" target="complete" value="">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="795" y="2044" />
-            </Array>
+            <mxPoint x="439" y="2018" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="ZkPNvruMjaY2mdVh_Oth-1" edge="1" parent="1" source="ship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#476579;" target="depart">
@@ -558,37 +538,37 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="transport-cost-frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1;" value="" vertex="1">
-          <mxGeometry height="195" width="1190" x="57" y="2193" as="geometry" />
+          <mxGeometry height="189" width="1190" x="57" y="2193" as="geometry" />
         </mxCell>
         <mxCell id="transport-cost-title" parent="1" style="text;html=1;fontFamily=Arial;align=left;verticalAlign=middle;fontColor=#25475B;fontSize=19;fontStyle=1;" value="GHI NHẬN CHI PHÍ VẬN CHUYỂN" vertex="1">
-          <mxGeometry height="29" width="1090" x="89" y="2211" as="geometry" />
+          <mxGeometry height="29" width="1090" x="85" y="2211" as="geometry" />
         </mxCell>
         <mxCell id="transport-cost-estimate" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=14;fillColor=#E7F3FA;strokeColor=#648DA6;strokeWidth=1.5;fontColor=#20465F;fontSize=17;spacing=7;" value="&lt;b&gt;Ghi nhận chi phí lên NAV&lt;/b&gt;&lt;br&gt;&lt;small&gt;Chi phí tạm tính, chưa có hóa đơn&lt;/small&gt;" vertex="1">
-          <mxGeometry height="62" width="282" x="116" y="2283" as="geometry" />
+          <mxGeometry height="62" width="282" x="116" y="2272" as="geometry" />
         </mxCell>
         <mxCell id="transport-cost-reconcile" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=14;fillColor=#E7F3FA;strokeColor=#648DA6;strokeWidth=1.5;fontColor=#20465F;fontSize=17;spacing=7;" value="&lt;b&gt;Kế toán đối chiếu chi phí&lt;/b&gt;&lt;br&gt;&lt;small&gt;Khi nhận hóa đơn vận chuyển&lt;/small&gt;" vertex="1">
-          <mxGeometry height="62" width="326" x="467" y="2283" as="geometry" />
+          <mxGeometry height="62" width="326" x="467" y="2272" as="geometry" />
         </mxCell>
         <mxCell id="transport-cost-post" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=14;fillColor=#E7F3FA;strokeColor=#648DA6;strokeWidth=1.5;fontColor=#20465F;fontSize=17;spacing=7;" value="&lt;b&gt;Post G/L&lt;/b&gt;" vertex="1">
-          <mxGeometry height="62" width="227" x="880" y="2283" as="geometry" />
+          <mxGeometry height="62" width="227" x="880" y="2272" as="geometry" />
         </mxCell>
         <mxCell id="discussion-title" parent="1" style="text;html=1;fontFamily=Arial;align=left;verticalAlign=middle;fontColor=#25475B;fontSize=20;fontStyle=1;" value="CÁC VẤN ĐỀ CẦN THẢO LUẬN" vertex="1">
           <mxGeometry height="34" width="455" x="1294" y="1003" as="geometry" />
         </mxCell>
-        <mxCell id="discussion-two-trips" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;1. Một Sales Order chuyển cần hai chuyến xe&lt;/b&gt;&lt;br&gt;&lt;br&gt;Web Admin hiện chỉ cho nhập một xe cho mỗi yêu cầu vận chuyển (YCVC).&lt;br&gt;&lt;br&gt;&lt;b&gt;Quy tắc đã chốt:&lt;/b&gt; Số đơn con bằng số lần giao, kể cả cùng xe. Mỗi chuyến có 1 phiếu xuất kho và 1 hóa đơn.&lt;br&gt;&lt;br&gt;Hai chuyến cho cùng một đơn vướng quy tắc trên. &lt;b&gt;Cần chốt:&lt;/b&gt; Khi Logistics cần thêm xe, tách đơn và YCVC trước khi đặt xe hay cho phép ngoại lệ?" vertex="1">
+        <mxCell id="discussion-two-trips" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;1. Một Sales Order chuyển cần hai chuyến xe&lt;/b&gt;&lt;br&gt;&lt;br&gt;Web Admin hiện chỉ cho nhập một xe cho mỗi yêu cầu vận chuyển.&lt;br&gt;&lt;br&gt;&lt;div&gt;Việc tạo 2 chuyến xe cho cùng một đơn sẽ vi phạm &lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;quy tắc đã chốt:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; Số đơn con bằng số lần giao, kể cả cùng xe. Mỗi chuyến có 1 phiếu xuất kho và 1 hóa đơn.&lt;/span&gt;&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Cần chốt:&lt;/b&gt;&amp;nbsp;Hướng xử lý khi Logistics đặt nhiều xe cho 1 đơn.&lt;/div&gt;" vertex="1">
           <mxGeometry height="323" width="455" x="1293" y="1082" as="geometry" />
         </mxCell>
-        <mxCell id="discussion-departure" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;2. Ai xác nhận xe xuất phát?&lt;/b&gt;&lt;br&gt;&lt;br&gt;Hiện chưa có đầu mối chịu trách nhiệm xác nhận trên hệ thống.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cần chốt:&lt;/b&gt; Giao cho Sales Admin hay Logistics, hay để hệ thống tự đánh dấu sau khi Sales Admin Post Ship?&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Xe xuất phát là mốc để gửi thông báo cho Sup&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+        <mxCell id="discussion-departure" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;2. Ai xác nhận xe xuất phát?&lt;/b&gt;&lt;br&gt;&lt;br&gt;Hiện chưa có đầu mối chịu trách nhiệm xác nhận trên hệ thống.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cần chốt:&lt;/b&gt; Giao cho Sales Admin hay Logistics, hay để hệ thống tự đánh dấu sau khi Sales Admin Post Ship?&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="308" width="455" x="1293" y="1490" as="geometry" />
         </mxCell>
         <mxCell id="discussion-cost-accounting" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;4. Ghi nhận chi phí vận chuyển trên NAV&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Trước khi có hóa đơn:&lt;/b&gt; Ghi chi phí tạm tính bằng chứng từ hoặc nghiệp vụ nào? Dùng tài khoản nào?&lt;br&gt;&lt;br&gt;&lt;b&gt;Khi có hóa đơn:&lt;/b&gt; Kế toán đối chiếu và cập nhật khoản tạm tính hoặc chênh lệch thế nào trước khi Post G/L?" vertex="1">
-          <mxGeometry height="284" width="455" x="1293" y="2225" as="geometry" />
+          <mxGeometry height="284" width="455" x="1293" y="2193" as="geometry" />
         </mxCell>
-        <mxCell id="complete-to-transport-cost" edge="1" parent="1" source="complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#476579;exitX=0;exitY=0.5;entryX=0;entryY=0.5;libavoidRouting=1;" target="transport-cost-estimate" value="">
+        <mxCell id="complete-to-transport-cost" edge="1" parent="1" source="complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.7;strokeColor=#6088A3;exitX=0;exitY=0.5;entryX=0;entryY=0.5;libavoidRouting=1;" target="transport-cost-estimate" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="73" y="2044" />
-              <mxPoint x="73" y="2314" />
+              <mxPoint x="69" y="2103" />
+              <mxPoint x="69" y="2303" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -604,22 +584,25 @@
         <mxCell id="depart-to-discussion" edge="1" parent="1" source="depart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;endFill=0;strokeWidth=1.7;strokeColor=#A3874D;dashed=1;dashPattern=4 4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="discussion-departure" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="transport-cost-to-discussion" edge="1" parent="1" source="transport-cost-post" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;endFill=0;strokeWidth=1.7;strokeColor=#A3874D;dashed=1;dashPattern=4 4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="">
+        <mxCell id="transport-cost-to-discussion" edge="1" parent="1" source="transport-cost-post" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;endFill=0;strokeWidth=1.7;strokeColor=#A3874D;dashed=1;dashPattern=4 4;exitX=1;exitY=0.5;entryX=0.006;entryY=0.461;entryDx=0;entryDy=0;entryPerimeter=0;" target="discussion-cost-accounting" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1293" y="2293" as="targetPoint" />
+            <mxPoint x="1293" y="2282" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="_oZwiMJ-7ikTr1OwSQNH-1" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;3.&lt;/b&gt;&lt;div&gt;&lt;b&gt;đề xuất sup đánh giá đơn&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;admin đánh giá CX&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="227" width="455" x="1293" y="1888" as="geometry" />
+        <mxCell id="_oZwiMJ-7ikTr1OwSQNH-1" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;3.&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="227" width="455" x="1293" y="1937" as="geometry" />
         </mxCell>
         <mxCell id="_oZwiMJ-7ikTr1OwSQNH-3" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Arial;rounded=1;arcSize=8;strokeWidth=1.5;fontSize=19;align=left;verticalAlign=top;spacing=16;fillColor=#f9f7ed;strokeColor=#36393d;" value="&lt;b&gt;nếu cho phép 1 đơn 2 cx, ai là ng phân hàng lên mỗi xe&lt;/b&gt;" vertex="1">
-          <mxGeometry height="323" width="455" x="1835" y="1107" as="geometry" />
+          <mxGeometry height="323" width="455" x="2260" y="1082" as="geometry" />
+        </mxCell>
+        <mxCell id="xg_s9WzIIJp7pDUr0rT6-2" edge="1" parent="1" source="invoice-print" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rating">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="transfer-today-v1" name="Transfer">
-    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="1624" dy="1258" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="650" pageHeight="1200" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -630,7 +613,7 @@
           <mxGeometry height="32" width="985" x="28" y="100" as="geometry" />
         </mxCell>
         <mxCell id="current-need" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;fillColor=#D5EFE1;swimlaneFillColor=#F4FBF7;strokeColor=#39886E;fontColor=#225A48;" value="Bên cần hàng&lt;br&gt;(Sales Admin/Thủ kho)" vertex="1">
-          <mxGeometry height="863" width="350" x="28" y="142" as="geometry" />
+          <mxGeometry height="863" width="350" x="28" y="141" as="geometry" />
         </mxCell>
         <mxCell id="list" parent="current-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Lập danh sách hàng&lt;br&gt;&lt;small&gt;Excel&lt;/small&gt;" vertex="1">
           <mxGeometry height="54" width="200" x="78" y="92" as="geometry" />
@@ -668,7 +651,7 @@
           <mxGeometry height="54" width="200" x="67" y="486" as="geometry" />
         </mxCell>
         <mxCell id="current-warehouse" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EFEE;swimlaneFillColor=#F5FBFA;strokeColor=#4A8E88;fontColor=#265D5A;" value="Kế toán kho/Thủ kho" vertex="1">
-          <mxGeometry height="863" width="294" x="720" y="140" as="geometry" />
+          <mxGeometry height="863" width="294" x="720" y="141" as="geometry" />
         </mxCell>
         <mxCell id="create" parent="current-warehouse" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#DEF3F0;strokeColor=#4A8E88;fontColor=#265D5A;" value="Tạo Transfer Order&lt;br&gt;&lt;small&gt;Cập nhật TO trên NAV&lt;/small&gt;" vertex="1">
           <mxGeometry height="56" width="200" x="36" y="604" as="geometry" />
@@ -823,7 +806,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="web-ship-to-web-receive" edge="1" parent="1" source="web-ship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#476579;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="web-receive" value="Hàng đến">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="0.7616" as="geometry">
+            <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="856" y="1963" />
             </Array>
@@ -832,19 +816,16 @@
         <mxCell id="web-receive-to-web-post-receive" edge="1" parent="1" source="web-receive" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#476579;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="web-post-receive" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="notes-heading" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;fontSize=23;fontStyle=1;fontColor=#153749;" value="Ghi chú" vertex="1">
-          <mxGeometry height="34" width="342" x="1042" y="100" as="geometry" />
-        </mxCell>
-        <mxCell id="to-open" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fontSize=16;fillColor=#FFF4D2;strokeColor=#BC993E;fontColor=#5B4616;" value="&lt;b&gt;Xe thường đã được đặt trước hoặc cùng lúc TO được tạo trên NAV.&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Các vấn đề cần thảo luận&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1. Khi nào tạo TO?&lt;/b&gt;&lt;br&gt;Tạo trước để gửi yêu cầu trên Web Admin, hay sau khi chốt lượng hàng và sức chở?&lt;br&gt;&lt;br&gt;&lt;b&gt;2. Khi nào được đặt xe?&lt;/b&gt;&lt;br&gt;Phân biệt hỏi khả năng bố trí xe và đặt xe chính thức. Ai xác nhận chốt xe?&lt;br&gt;&lt;br&gt;&lt;b&gt;3. Ai phụ trách TO và yêu cầu vận chuyển?&lt;/b&gt;&lt;br&gt;Ai tạo, sửa và liên kết TO với yêu cầu và chuyến? Nếu Logistics từ chối vì thiếu sức chở, ai sửa TO và gửi lại yêu cầu?&lt;br&gt;&lt;br&gt;&lt;b&gt;4. Ai xác nhận xuất và nhận hàng?&lt;/b&gt;&lt;br&gt;Chốt người Post Ship, người kiểm đếm và Post Receive. Ai xử lý khi lượng nhận khác TO?" vertex="1">
-          <mxGeometry height="465" width="405" x="1042" y="140" as="geometry" />
+        <mxCell id="to-open" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fontSize=19;fillColor=#FFF4D2;strokeColor=#BC993E;fontColor=#5B4616;" value="&lt;b&gt;Xe thường đã được đặt trước hoặc cùng lúc TO được tạo trên NAV.&lt;/b&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="183" width="405" x="1042" y="190" as="geometry" />
         </mxCell>
         <mxCell id="d8rGaQKh0I2mbS8zVDgh-1" edge="1" parent="1" source="hand-off" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="444.9999999999998" y="654.1150440000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="0h_BFdTJrJXr6HJulAXH-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=13;fontFamily=Arial;fontSize=16;fillColor=#FFF4D2;strokeColor=#BC993E;fontColor=#5B4616;" value="TO là căn cứ để tạo yêu cầu vận chuyển" vertex="1">
-          <mxGeometry height="232" width="342" x="1067" y="1133" as="geometry" />
+        <mxCell id="0h_BFdTJrJXr6HJulAXH-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fontSize=19;fillColor=#FFF4D2;strokeColor=#BC993E;fontColor=#5B4616;fontStyle=1" value="TO là căn cứ để tạo yêu cầu vận chuyển" vertex="1">
+          <mxGeometry height="232" width="342" x="1067" y="1185" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
