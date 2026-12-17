@@ -603,46 +603,52 @@
           <mxGeometry height="32" width="985" x="28" y="985" as="geometry" />
         </mxCell>
         <mxCell id="web-need" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D5EFE1;swimlaneFillColor=#F4FBF7;strokeColor=#39886E;fontColor=#225A48;" value="Bên cần hàng" vertex="1">
-          <mxGeometry height="778" width="350" x="28" y="1025" as="geometry" />
+          <mxGeometry height="854" width="350" x="28" y="1025" as="geometry" />
         </mxCell>
-        <mxCell id="web-create-to" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Tạo Transfer Order&lt;br&gt;&lt;small&gt;NAV&lt;/small&gt;" vertex="1">
+        <mxCell id="web-list" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Lập danh sách hàng" vertex="1">
           <mxGeometry height="54" width="200" x="78" y="54" as="geometry" />
         </mxCell>
+        <mxCell id="web-create-to" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Tạo Transfer Order&lt;br&gt;&lt;small&gt;NAV&lt;/small&gt;" vertex="1">
+          <mxGeometry height="54" width="200" x="78" y="130" as="geometry" />
+        </mxCell>
         <mxCell id="web-send" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Tạo và gửi yêu cầu&lt;br&gt;vận chuyển cho TO" vertex="1">
-          <mxGeometry height="56" width="200" x="78" y="130" as="geometry" />
+          <mxGeometry height="56" width="200" x="78" y="206" as="geometry" />
         </mxCell>
         <mxCell id="web-adjust" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Chỉnh sửa số lượng&lt;br&gt;hàng trên TO" vertex="1">
-          <mxGeometry height="58" width="200" x="78" y="335" as="geometry" />
+          <mxGeometry height="58" width="200" x="78" y="411" as="geometry" />
         </mxCell>
         <mxCell id="web-receive" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Nhận hàng" vertex="1">
-          <mxGeometry height="54" width="200" x="78" y="595" as="geometry" />
+          <mxGeometry height="54" width="200" x="78" y="671" as="geometry" />
         </mxCell>
         <mxCell id="web-post-receive" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Post Receive" vertex="1">
-          <mxGeometry height="54" width="200" x="78" y="683" as="geometry" />
+          <mxGeometry height="54" width="200" x="78" y="759" as="geometry" />
         </mxCell>
         <mxCell id="web-logistics" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EAF9;swimlaneFillColor=#F4F9FE;strokeColor=#5083AE;fontColor=#24547B;" value="Logistics" vertex="1">
-          <mxGeometry height="778" width="342" x="378" y="1025" as="geometry" />
+          <mxGeometry height="854" width="342" x="378" y="1025" as="geometry" />
         </mxCell>
         <mxCell id="web-review" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Tiếp nhận yêu cầu&lt;br&gt;vận chuyển" vertex="1">
-          <mxGeometry height="56" width="200" x="67" y="130" as="geometry" />
+          <mxGeometry height="56" width="200" x="67" y="206" as="geometry" />
         </mxCell>
         <mxCell id="web-available" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rhombus;fontStyle=1;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Có xe đáp ứng&lt;br&gt;lượng hàng?" vertex="1">
-          <mxGeometry height="88" width="202" x="66" y="205" as="geometry" />
+          <mxGeometry height="88" width="202" x="66" y="281" as="geometry" />
         </mxCell>
         <mxCell id="web-decline" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#FDE9E6;strokeColor=#B2554D;fontColor=#7B312B;" value="Từ chối chuyến" vertex="1">
-          <mxGeometry height="58" width="142" x="24" y="335" as="geometry" />
+          <mxGeometry height="58" width="142" x="24" y="411" as="geometry" />
         </mxCell>
         <mxCell id="web-create-trip" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Tạo chuyến xe" vertex="1">
-          <mxGeometry height="58" width="142" x="180" y="335" as="geometry" />
+          <mxGeometry height="58" width="142" x="180" y="411" as="geometry" />
         </mxCell>
         <mxCell id="web-plate" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Nhập biển số xe&lt;br&gt;&lt;small&gt;Ngay khi có thông tin&lt;/small&gt;" vertex="1">
-          <mxGeometry height="59" width="166" x="168" y="420" as="geometry" />
+          <mxGeometry height="59" width="166" x="168" y="496" as="geometry" />
         </mxCell>
         <mxCell id="web-warehouse" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EFEE;swimlaneFillColor=#F5FBFA;strokeColor=#4A8E88;fontColor=#265D5A;" value="Kế toán kho" vertex="1">
-          <mxGeometry height="778" width="294" x="720" y="1025" as="geometry" />
+          <mxGeometry height="854" width="294" x="720" y="1025" as="geometry" />
         </mxCell>
         <mxCell id="web-ship" parent="web-warehouse" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#DEF3F0;strokeColor=#4A8E88;fontColor=#265D5A;" value="Post Ship" vertex="1">
-          <mxGeometry height="54" width="200" x="36" y="505" as="geometry" />
+          <mxGeometry height="54" width="200" x="36" y="581" as="geometry" />
+        </mxCell>
+        <mxCell id="web-list-to-web-create-to" edge="1" parent="1" source="web-list" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#476579;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="web-create-to" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="web-create-to-to-web-send" edge="1" parent="1" source="web-create-to" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#476579;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="web-send" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -656,18 +662,18 @@
         <mxCell id="web-available-to-web-decline" edge="1" parent="1" source="web-available" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#CC0000;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="web-decline" value="Không">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="405" y="1274" />
-              <mxPoint x="405" y="1344" />
-              <mxPoint x="473" y="1344" />
+              <mxPoint x="405" y="1350" />
+              <mxPoint x="405" y="1420" />
+              <mxPoint x="473" y="1420" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="web-available-to-web-create-trip" edge="1" parent="1" source="web-available" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#00CC00;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="web-create-trip" value="Có">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="687" y="1274" />
-              <mxPoint x="687" y="1344" />
-              <mxPoint x="629" y="1344" />
+              <mxPoint x="687" y="1350" />
+              <mxPoint x="687" y="1420" />
+              <mxPoint x="629" y="1420" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -677,8 +683,8 @@
         <mxCell id="web-adjust-to-web-send" edge="1" parent="1" source="web-adjust" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#A04C43;fontColor=#A04C43;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;dashed=1;" target="web-send" value="Gửi lại yêu cầu">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="79" y="1389" />
-              <mxPoint x="79" y="1183" />
+              <mxPoint x="79" y="1465" />
+              <mxPoint x="79" y="1259" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -688,14 +694,14 @@
         <mxCell id="web-plate-to-web-ship" edge="1" parent="1" source="web-plate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#476579;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="web-ship" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="629" y="1557" />
+              <mxPoint x="629" y="1633" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="web-ship-to-web-receive" edge="1" parent="1" source="web-ship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.65;strokeColor=#476579;fontColor=#476579;fontSize=14;fontStyle=1;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="web-receive" value="Hàng đến">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="856" y="1647" />
+              <mxPoint x="856" y="1723" />
             </Array>
           </mxGeometry>
         </mxCell>
