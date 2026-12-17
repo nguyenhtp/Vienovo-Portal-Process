@@ -507,7 +507,7 @@
         <mxCell id="current-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;fontSize=23;fontStyle=1;fontColor=#153749;" value="Luồng hiện tại · Chốt hàng và đặt xe trước khi tạo TO" vertex="1">
           <mxGeometry height="32" width="985" x="28" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="current-need" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D5EFE1;swimlaneFillColor=#F4FBF7;strokeColor=#39886E;fontColor=#225A48;" value="Bên cần hàng" vertex="1">
+        <mxCell id="current-need" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;fillColor=#D5EFE1;swimlaneFillColor=#F4FBF7;strokeColor=#39886E;fontColor=#225A48;" value="Bên cần hàng&lt;br&gt;(Sales Admin/Thủ kho)" vertex="1">
           <mxGeometry height="802" width="350" x="28" y="140" as="geometry" />
         </mxCell>
         <mxCell id="list" parent="current-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Lập danh sách hàng&lt;br&gt;&lt;small&gt;Excel&lt;/small&gt;" vertex="1">
@@ -536,7 +536,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="current-logistics" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EAF9;swimlaneFillColor=#F4F9FE;strokeColor=#5083AE;fontColor=#24547B;" value="Logistics" vertex="1">
+        <mxCell id="current-logistics" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EAF9;swimlaneFillColor=#F4F9FE;strokeColor=#5083AE;fontColor=#24547B;" value="Logistics" vertex="1">
           <mxGeometry height="802" width="342" x="378" y="140" as="geometry" />
         </mxCell>
         <mxCell id="capacity" parent="current-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rhombus;fontStyle=1;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Có xe phù hợp&lt;br&gt;với lượng hàng?" vertex="1">
@@ -545,7 +545,7 @@
         <mxCell id="book" parent="current-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Đặt xe" vertex="1">
           <mxGeometry height="54" width="200" x="67" y="454" as="geometry" />
         </mxCell>
-        <mxCell id="current-warehouse" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EFEE;swimlaneFillColor=#F5FBFA;strokeColor=#4A8E88;fontColor=#265D5A;" value="Kế toán kho" vertex="1">
+        <mxCell id="current-warehouse" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EFEE;swimlaneFillColor=#F5FBFA;strokeColor=#4A8E88;fontColor=#265D5A;" value="Kế toán kho/Thủ kho" vertex="1">
           <mxGeometry height="802" width="294" x="720" y="140" as="geometry" />
         </mxCell>
         <mxCell id="create" parent="current-warehouse" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#DEF3F0;strokeColor=#4A8E88;fontColor=#265D5A;" value="Tạo Transfer Order&lt;br&gt;&lt;small&gt;Cập nhật TO trên NAV&lt;/small&gt;" vertex="1">
@@ -602,7 +602,7 @@
         <mxCell id="web-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;fontSize=23;fontStyle=1;fontColor=#153749;" value="Luồng đề xuất · Tạo TO trên NAV trước, gửi yêu cầu vận chuyển trên Web Admin" vertex="1">
           <mxGeometry height="32" width="985" x="28" y="985" as="geometry" />
         </mxCell>
-        <mxCell id="web-need" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D5EFE1;swimlaneFillColor=#F4FBF7;strokeColor=#39886E;fontColor=#225A48;" value="Bên cần hàng" vertex="1">
+        <mxCell id="web-need" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;fillColor=#D5EFE1;swimlaneFillColor=#F4FBF7;strokeColor=#39886E;fontColor=#225A48;" value="Bên cần hàng&lt;br&gt;(Sales Admin/Thủ kho)" vertex="1">
           <mxGeometry height="854" width="350" x="28" y="1025" as="geometry" />
         </mxCell>
         <mxCell id="web-list" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Lập danh sách hàng" vertex="1">
@@ -623,7 +623,7 @@
         <mxCell id="web-post-receive" parent="web-need" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E2F4E9;strokeColor=#39886E;fontColor=#225A48;" value="Post Receive" vertex="1">
           <mxGeometry height="54" width="200" x="78" y="759" as="geometry" />
         </mxCell>
-        <mxCell id="web-logistics" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EAF9;swimlaneFillColor=#F4F9FE;strokeColor=#5083AE;fontColor=#24547B;" value="Logistics" vertex="1">
+        <mxCell id="web-logistics" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EAF9;swimlaneFillColor=#F4F9FE;strokeColor=#5083AE;fontColor=#24547B;" value="Logistics" vertex="1">
           <mxGeometry height="854" width="342" x="378" y="1025" as="geometry" />
         </mxCell>
         <mxCell id="web-review" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Tiếp nhận yêu cầu&lt;br&gt;vận chuyển" vertex="1">
@@ -641,7 +641,7 @@
         <mxCell id="web-plate" parent="web-logistics" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#E3F0FC;strokeColor=#5083AE;fontColor=#24547B;" value="Nhập biển số xe&lt;br&gt;&lt;small&gt;Ngay khi có thông tin&lt;/small&gt;" vertex="1">
           <mxGeometry height="59" width="166" x="168" y="496" as="geometry" />
         </mxCell>
-        <mxCell id="web-warehouse" parent="1" style="swimlane;horizontal=1;startSize=42;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EFEE;swimlaneFillColor=#F5FBFA;strokeColor=#4A8E88;fontColor=#265D5A;" value="Kế toán kho" vertex="1">
+        <mxCell id="web-warehouse" parent="1" style="swimlane;horizontal=1;startSize=48;rounded=0;collapsible=0;html=1;fontFamily=Arial;fontSize=19;fontStyle=1;fillColor=#D9EFEE;swimlaneFillColor=#F5FBFA;strokeColor=#4A8E88;fontColor=#265D5A;" value="Kế toán kho/Thủ kho" vertex="1">
           <mxGeometry height="854" width="294" x="720" y="1025" as="geometry" />
         </mxCell>
         <mxCell id="web-ship" parent="web-warehouse" style="html=1;whiteSpace=wrap;spacing=5;fontSize=17;fontFamily=Arial;strokeWidth=1.5;rounded=1;arcSize=16;fillColor=#DEF3F0;strokeColor=#4A8E88;fontColor=#265D5A;" value="Post Ship" vertex="1">
